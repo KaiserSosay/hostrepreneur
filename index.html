@@ -8,18 +8,18 @@
 <link rel="canonical" href="https://www.hostrepreneur.com/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://www.hostrepreneur.com/" />
-<meta property="og:title" content="Hostrepreneur — Run like a Hostrepreneur." />
+<meta property="og:title" content="Hostrepreneur — Host like an entrepreneur." />
 <meta property="og:description" content="Plays, tools and templates for a profitable rental with five-star reviews: ranking, pricing, photos, turnover systems and direct bookings on Airbnb, Vrbo and Booking.com. A new Weekly Play every Monday." />
 <meta property="og:image" content="https://www.hostrepreneur.com/images/og.jpg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Sophia, the Hostrepreneur host — run like a hostrepreneur." />
+<meta property="og:image:alt" content="Sophia, the Hostrepreneur host — host like an entrepreneur." />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Hostrepreneur — Run like a Hostrepreneur." />
+<meta name="twitter:title" content="Hostrepreneur — Host like an entrepreneur." />
 <meta name="twitter:description" content="Plays, tools and templates for a profitable rental with five-star reviews: ranking, pricing, photos, turnover systems and direct bookings on Airbnb, Vrbo and Booking.com." />
 <meta name="twitter:image" content="https://www.hostrepreneur.com/images/og.jpg" />
-<meta name="twitter:image:alt" content="Sophia, the Hostrepreneur host — run like a hostrepreneur." />
+<meta name="twitter:image:alt" content="Sophia, the Hostrepreneur host — host like an entrepreneur." />
 <link rel="icon" href="data:," />
 <title>Hostrepreneur — Rank Higher on Airbnb, Vrbo &amp; Booking.com | Pricing, Reviews &amp; Direct Bookings</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -274,8 +274,10 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
 
 /* ===== Fuzz-style front sections ===== */
 .brand{display:flex;align-items:center;text-decoration:none}
-.brand img{height:48px;width:auto}
-@media(max-width:560px){.brand img{height:38px}}
+.brand-lockup{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.brand-lockup img{height:36px;width:auto;display:block}
+.brand-tag{font-family:'Public Sans',sans-serif;font-size:.5rem;font-weight:600;letter-spacing:.3em;line-height:1;color:var(--slate);white-space:nowrap}
+@media(max-width:560px){.brand-lockup img{height:24px}.brand-tag{font-size:.38rem;letter-spacing:.24em}}
 .f-hero{padding:72px 0 40px}
 @media(min-width:900px){.f-hero{padding:120px 0 64px}}
 .eyebrow{font-size:1.02rem;font-weight:600;color:var(--slate);margin:0}
@@ -383,8 +385,8 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
       "@type": "Organization",
       "name": "Hostrepreneur",
       "url": "https://www.hostrepreneur.com/",
-      "logo": "https://www.hostrepreneur.com/images/logo.webp",
-      "slogan": "Run like a Hostrepreneur.",
+      "logo": "https://www.hostrepreneur.com/images/logo-lockup.webp",
+      "slogan": "Host like an entrepreneur.",
       "description": "Practical plays, tools and templates for short-term rental hosts: ranking higher on Airbnb, Vrbo and Booking.com, pricing strategy, occupancy, direct bookings, guest reviews and cleaning and turnover systems."
     },
     {
@@ -471,7 +473,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
 <body>
 <header>
   <div class="wrap hbar">
-    <a class="brand" href="#top" aria-label="Hostrepreneur — Run like a Hostrepreneur"><img src="images/logo.webp" alt="Hostrepreneur — Run like a Hostrepreneur" width="760" height="192"></a>
+    <a class="brand" href="#top" aria-label="Hostrepreneur — Host like an entrepreneur"><span class="brand-lockup"><img src="images/logo-lockup.webp" alt="Hostrepreneur" width="880" height="176"><span class="brand-tag">HOST LIKE AN ENTREPRENEUR</span></span></a>
     <nav class="main" aria-label="Main">
       <a href="#teach">Teach</a>
       <a href="#playbooks">Playbooks</a>
@@ -488,7 +490,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
 <main id="top">
 <div class="wrap f-hero">
     <p class="eyebrow">Say hi. <b>Sophia&rsquo;s hosting.</b></p>
-    <h1 class="giant">Run like a <span class="hl">hostrepreneur</span>.</h1>
+    <h1 class="giant">Host like an <span class="hl">entrepreneur</span>.</h1>
     <p class="f-lede">Hostrepreneur is the home and the source for short-term rental hosts who want one thing: a profitable rental that guests rave about. Learn the plays, compare notes with other operators, and run your rentals like a business — ranking, pricing, photos and guest experience, platform by platform — so the calendar fills and the reviews come back five stars.</p>
     <div class="f-hero-img">
       <img src="images/hero.webp" srcset="images/hero-768.webp 768w, images/hero.webp 1200w" sizes="(min-width:920px) 1128px, 92vw" width="1200" height="1500" fetchpriority="high" alt="Sophia, the Hostrepreneur host, mid-explanation in a bright rental living room">
@@ -882,7 +884,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
         <div class="rhythm-row"><b>Friday host question</b><p>Every Friday, one real question from a host gets answered in the open, and one listing gets a makeover, with permission or anonymized. Bring yours through the comments on any channel.</p></div>
         <div class="rhythm-row"><b>Real numbers, shared properly</b><p>Hosts share a real number from their own operation, with written permission, the source and the date range attached. No invented member counts, no borrowed testimonials, no engagement claims we cannot show.</p></div>
         <div class="rhythm-row"><b>Field Notes</b><p>Short notes from real operators in the field: what happened, what changed, what it cost or earned. 45 to 90 seconds on video, a short read in print.</p></div>
-        <div class="rhythm-row"><b>Wear the line</b><p>“Run like a Hostrepreneur.” is yours to use. Put it in your own bio, your listing, or your cleaner group chat. It means the work is run like a business and guests are treated like people.</p></div>
+        <div class="rhythm-row"><b>Wear the line</b><p>“Host like an entrepreneur.” is yours to use. Put it in your own bio, your listing, or your cleaner group chat. It means the work is run like a business and guests are treated like people.</p></div>
       </div>
       <p style="margin-top:24px;display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center"><a class="btn btn-primary" href="#checklist">Get the free Launch Checklist</a><a class="text-link" href="#play1">Read this week's Weekly Play</a></p>
       <p style="color:var(--muted);margin-top:12px;font-size:.93rem">Joining the readership starts with the Checklist and the Monday play. That is the list, and it stays free.</p>
@@ -916,12 +918,12 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
       <div class="hub" id="brand-kit">
         <div class="num-label">01 — Brand kit</div>
         <h3>Hostrepreneur</h3>
-        <p style="color:var(--muted);margin-top:8px"><strong style="color:var(--ink)">Tagline:</strong> Run like a Hostrepreneur. &nbsp; <strong style="color:var(--ink)">Byline in every bio:</strong> by CoHostPro &nbsp; <strong style="color:var(--ink)">For:</strong> owner-operators and small co-hosts with 1 to 10 listings who run rentals like a business.</p>
+        <p style="color:var(--muted);margin-top:8px"><strong style="color:var(--ink)">Tagline:</strong> Host like an entrepreneur. &nbsp; <strong style="color:var(--ink)">Byline in every bio:</strong> by CoHostPro &nbsp; <strong style="color:var(--ink)">For:</strong> owner-operators and small co-hosts with 1 to 10 listings who run rentals like a business.</p>
         <div class="hub-grid" style="margin-top:18px">
           <div class="kit-card"><h4>Voice</h4><p>A host who has done it, talking to another host. Direct, specific, confident, a little wry. No hype, no guru talk, no “crush it” language. Teach first, sell almost never.</p><ul><li>Say the exact step, number, or field name</li><li>One idea per sentence where you can</li><li>If we have not measured it, we do not claim it</li></ul></div>
           <div class="kit-card"><h4>Visual identity — locked palette</h4><p>Quadro's structure at half the volume. White does most of the work, tile cards sit quietly on it, and colour is spent carefully: roughly 75% white and tile, 15% ink, 7% green, 3% orange. Full rules are in the Brand Guide below (section 07).</p><div class="swatch"><span><i class="dot" style="background:#FFFFFF"></i> White #FFFFFF</span><span><i class="dot" style="background:#F0F5F1"></i> Tile #F0F5F1</span><span><i class="dot" style="background:#D9E3DC"></i> Line #D9E3DC</span><span><i class="dot" style="background:#14201B"></i> Ink #14201B</span><span><i class="dot" style="background:#4F5D56"></i> Slate #4F5D56</span><span><i class="dot" style="background:#12402F"></i> Host Green #12402F</span><span><i class="dot" style="background:#F5822A"></i> Marker Orange #F5822A</span><span><i class="dot" style="background:#B0440C"></i> Burnt Orange #B0440C</span><span><i class="dot" style="background:#F2BE4A"></i> Gold #F2BE4A</span></div><p style="margin-top:10px"><strong>Type:</strong> Newsreader 500 for hero, headings and card titles. Public Sans for body, labels, step numbers, buttons and captions. Sentence case everywhere.</p><p style="margin-top:8px"><strong>Hard rules:</strong> Marker Orange is a highlight block behind ink text only, at most one per screen, never white text on it. Gold only on Host Green, never on white.</p></div>
-          <div class="kit-card"><h4>Title cards &amp; captions — vertical video</h4><ul><li><strong>Format:</strong> Design at 1080 × 1920, all text inside safe-area margins</li><li><strong>Hook card first:</strong> The claim, no logo</li><li><strong>Title card:</strong> Host Green background, pale green play number, white title. Example: “Play 01 — Your first photo is costing you clicks.”</li><li><strong>Step cards:</strong> Gold number, verb first, one line max, bottom third clear for captions</li><li><strong>Captions:</strong> Burned in on every video. Public Sans 700, white on Host Green at 88% opacity, phrase by phrase, one gold word per caption. No bouncing words, no all caps. Works sound-off.</li><li><strong>End card:</strong> White, tagline “Run like a Hostrepreneur.” + “by CoHostPro” + Launch Checklist door</li></ul></div>
-          <div class="kit-card"><h4>Recurring open &amp; close — The Weekly Play</h4><p><strong>Open (every episode, verbatim):</strong> “This is The Weekly Play. One move you can make today.”</p><p style="margin-top:8px"><strong>Close (every episode, verbatim):</strong> “Run the play, then check the list. The free Hostrepreneur Launch Checklist is linked. Run like a Hostrepreneur.”</p><p style="margin-top:8px">No other CTAs. No sponsor read inside the play itself.</p></div>
+          <div class="kit-card"><h4>Title cards &amp; captions — vertical video</h4><ul><li><strong>Format:</strong> Design at 1080 × 1920, all text inside safe-area margins</li><li><strong>Hook card first:</strong> The claim, no logo</li><li><strong>Title card:</strong> Host Green background, pale green play number, white title. Example: “Play 01 — Your first photo is costing you clicks.”</li><li><strong>Step cards:</strong> Gold number, verb first, one line max, bottom third clear for captions</li><li><strong>Captions:</strong> Burned in on every video. Public Sans 700, white on Host Green at 88% opacity, phrase by phrase, one gold word per caption. No bouncing words, no all caps. Works sound-off.</li><li><strong>End card:</strong> White, tagline “Host like an entrepreneur.” + “by CoHostPro” + Launch Checklist door</li></ul></div>
+          <div class="kit-card"><h4>Recurring open &amp; close — The Weekly Play</h4><p><strong>Open (every episode, verbatim):</strong> “This is The Weekly Play. One move you can make today.”</p><p style="margin-top:8px"><strong>Close (every episode, verbatim):</strong> “Run the play, then check the list. The free Hostrepreneur Launch Checklist is linked. Host like an entrepreneur.”</p><p style="margin-top:8px">No other CTAs. No sponsor read inside the play itself.</p></div>
           <div class="kit-card wide"><h4>On-camera format — recommendation</h4><p><strong>Recommended: Both, led by voiceover + screen recording.</strong> Primary format is voiceover with screen recordings and motion graphics showing the actual listing edit, because proof is the product: hosts trust a cursor doing the step more than a face claiming it. Add a consistent on-camera host for the open, close, Friday makeover, and host questions to build recognition.</p><p style="margin-top:8px"><strong>Why not AI-host only:</strong> Faster, but weaker trust for teardowns and numbers. <strong>Why not on-camera only:</strong> Slower to produce weekly and harder to show exact fields. The hybrid wins on speed, cost, effectiveness, and scale. If an AI-generated host or voice is used in any cut, label it as AI-generated wherever that platform requires it, in the caption and on screen.</p></div>
         </div>
       </div>
@@ -942,7 +944,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
         <div class="kit-card" style="margin-top:16px"><h4>Page setup checklist — every channel</h4><p><strong>Handle consistency:</strong> Use the same handle everywhere if available. <em>To be verified before claiming any handle</em> — do not print, announce, or print on graphics until availability is confirmed on that platform. Working target: @hostrepreneur (verify first).</p><ul>
           <li>☐ Handle verified and claimed (same spelling everywhere)</li>
           <li>☐ Display name: Hostrepreneur | The Weekly Play</li>
-          <li>☐ Bio includes “by CoHostPro” + tagline “Run like a Hostrepreneur.” + who it is for (hosts with 1–10 listings)</li>
+          <li>☐ Bio includes “by CoHostPro” + tagline “Host like an entrepreneur.” + who it is for (hosts with 1–10 listings)</li>
           <li>☐ Profile image: “H.” monogram / wordmark in white on Host Green #12402F, legible at 32px, same file everywhere</li>
           <li>☐ Banner/header (where supported): Host Green, tagline + “New play every Monday 9 AM ET”, gold only here on the green</li>
           <li>☐ Link: Launch Checklist link as the single link (link-in-bio page only if it points only to the Checklist and CoHost Pro Solo when live)</li>
@@ -1014,7 +1016,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
           <p style="margin-top:8px"><strong>Step 3 — Reply within the hour:</strong> “Save an inquiry reply, turn on alerts, answer the question they actually asked first. Fast and specific beats fast and generic.” [Show template + alert setting]</p>
           <p style="margin-top:8px"><strong>Proof:</strong> See proof plan below — no number is stated until it is measured.</p>
           <p style="margin-top:8px"><strong>Save line:</strong> “Save this and send it to your co-host before Friday — do the photo reorder together.”</p>
-          <p style="margin-top:8px"><strong>Door / Close:</strong> “Run the play, then check the list. The free Hostrepreneur Launch Checklist is linked. Run like a Hostrepreneur.”</p>
+          <p style="margin-top:8px"><strong>Door / Close:</strong> “Run the play, then check the list. The free Hostrepreneur Launch Checklist is linked. Host like an entrepreneur.”</p>
         </div>
 
         <div class="hub-grid" style="margin-top:16px">
@@ -1027,13 +1029,13 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
           <div class="native"><b>Instagram — Reel</b><p>Hook Cut A. Caption: “Play 01 is live. First five photos, a searchable title, reply within the hour. Full checklist in the link — free Launch Checklist. by CoHostPro. Save this for your next listing edit. #ShortTermRental #AirbnbHost #VacationRental” + AI label line if applicable. Burned-in captions.</p></div>
           <div class="native"><b>Instagram — Carousel (saved checklist)</b><p>Slide 1: Play 01 title card. Slides 2–4: Step 1 / 2 / 3 as tickable checklist. Slide 5: Photo order (hero, bedroom, experience, kitchen, detail). Slide 6: Save line + Checklist door. Caption mirrors Reel, ends “Send this to your co-host before Friday.”</p></div>
           <div class="native"><b>Instagram — Stories poll</b><p>Frame 1: “What is photo 1 on your listing right now?” Poll: Living space / Front door. Frame 2: “How fast is your typical reply?” Poll: Under 1 hr / Over 1 hr. Frame 3: Checklist link sticker + “Play 01 is live.”</p></div>
-          <div class="native"><b>TikTok + second hook cut</b><p>Post Cut A as main. Post Cut B (Hook 3, title angle) as the second cut — same steps, different first 2 seconds. Caption short: “Play 01: win the click, then win the search. Checklist linked. Run like a Hostrepreneur.” Pin a comment with the 3 steps in text for sound-off viewers.</p></div>
+          <div class="native"><b>TikTok + second hook cut</b><p>Post Cut A as main. Post Cut B (Hook 3, title angle) as the second cut — same steps, different first 2 seconds. Caption short: “Play 01: win the click, then win the search. Checklist linked. Host like an entrepreneur.” Pin a comment with the 3 steps in text for sound-off viewers.</p></div>
           <div class="native"><b>YouTube — Short</b><p>Cut A, title: “Airbnb: Win the Click, Then Win the Search | The Weekly Play 01”. Description: 3 steps in text, Launch Checklist link, “Hostrepreneur by CoHostPro — new play Mondays 9 AM ET.” Chapters not needed under 60s; end card holds 3 seconds.</p></div>
           <div class="native"><b>LinkedIn — Text post (Phase 2)</b><p>“Most listings do not lose bookings because the home is wrong. They lose them in the first five photos, a title no guest would search for, and a reply that arrives hours late. Play 01 this week: 1) Reorder the first five photos around how guests live in the home. 2) Rewrite the title as place + standout feature + sleeps. 3) Reply within the hour, specifically. Small operations, done weekly, compound. Full checklist is free — link in comments. Hostrepreneur, by CoHostPro.”</p></div>
           <div class="native"><b>Facebook — Video + discussion post (Phase 2)</b><p>Video: Cut A with native upload (not a link). Discussion post: “Host question for the group: what is photo 1 on your listing right now, and why did you pick it? This week’s play is reordering the first five and fixing the title. Curious what others lead with — living space, view, or exterior?” Checklist link in first comment.</p></div>
-          <div class="native"><b>X &amp; Threads — Thread (Phase 2)</b><p>1/ Play 01: Win the click, then win the search. 2/ Step 1 — Reorder your first five photos: living space first, front door later. 3/ Step 2 — Title = place + best feature + who it sleeps. Cut words no guest searches for. 4/ Step 3 — Reply within the hour, answer their actual question first. 5/ Save this, send it to your co-host, and grab the free Launch Checklist: [link] Run like a Hostrepreneur.</p></div>
+          <div class="native"><b>X &amp; Threads — Thread (Phase 2)</b><p>1/ Play 01: Win the click, then win the search. 2/ Step 1 — Reorder your first five photos: living space first, front door later. 3/ Step 2 — Title = place + best feature + who it sleeps. Cut words no guest searches for. 4/ Step 3 — Reply within the hour, answer their actual question first. 5/ Save this, send it to your co-host, and grab the free Launch Checklist: [link] Host like an entrepreneur.</p></div>
           <div class="native"><b>Pinterest — Checklist graphic copy (Phase 2)</b><p>Pin title: “Play 01 Checklist: Win the Click, Then Win the Search”. Graphic text: “☐ Photo 1 = best living space ☐ First 5 in hero order ☐ Title: place + feature + sleeps ☐ Reply template saved ☐ Alerts on — reply under 1 hour”. Description + Checklist link. Tall pin, Host Green header, gold rule (gold on green only).</p></div>
-          <div class="native"><b>Email — Monday send (Phase 2 list, copy ready)</b><p>Subject: “Play 01: Win the click, then win the search”. Preview: “Three steps you can finish today.” Body: Open line, 3 steps in full, save line, one button — “Get the free Launch Checklist” — close “Run like a Hostrepreneur. — Hostrepreneur, by CoHostPro”. No other links, no other offer.</p></div>
+          <div class="native"><b>Email — Monday send (Phase 2 list, copy ready)</b><p>Subject: “Play 01: Win the click, then win the search”. Preview: “Three steps you can finish today.” Body: Open line, 3 steps in full, save line, one button — “Get the free Launch Checklist” — close “Host like an entrepreneur. — Hostrepreneur, by CoHostPro”. No other links, no other offer.</p></div>
         </div>
       </div>
 
@@ -1095,7 +1097,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
           <div class="kit-card"><h4>Cards and buttons</h4><ul><li>Play cards: Tile background, 16px corners, 32px padding, no shadow</li><li>Where a card links, the whole card is clickable</li><li>Primary button: Host Green, white text, 48px tall, full pill. One per section. The label says what happens, for example “Read this week's play” or “Get the Launch Checklist”</li><li>Secondary actions: ink text links with a 1px underline. No outlined buttons.</li></ul></div>
           <div class="kit-card"><h4>Photography direction</h4><ul><li>Real host work: hands making a bed, a keypad at the door, a pricing calendar on screen</li><li>No handshakes, no pools with laptops, no luxury villas as the default picture of hosting</li><li>Blur door codes and addresses in every screenshot and photo</li><li>AI images are never presented as a real home or a real host</li></ul></div>
           <div class="kit-card"><h4>Motion</h4><ul><li>Subtle only: fade and rise, once</li><li>No tilted or draggable cards</li><li>No scroll hijacking, no parallax</li><li>Respect prefers-reduced-motion: when it is on, the motion is off</li></ul></div>
-          <div class="kit-card wide"><h4>Vertical video rules — The Weekly Play</h4><ul><li>Design at 1080 × 1920. Keep every word inside the safe area, within the margins</li><li>Hook card first, with no logo</li><li>Title card on Host Green, with the play number in pale green</li><li>Step cards: gold number, and the line starts with a verb</li><li>End card: white, the tagline “Run like a Hostrepreneur.” and “by CoHostPro”</li><li>Captions: Public Sans 700, white on Host Green at 88% opacity, burned in, phrase by phrase, one gold word per caption</li><li>No bouncing words, no all caps</li></ul></div>
+          <div class="kit-card wide"><h4>Vertical video rules — The Weekly Play</h4><ul><li>Design at 1080 × 1920. Keep every word inside the safe area, within the margins</li><li>Hook card first, with no logo</li><li>Title card on Host Green, with the play number in pale green</li><li>Step cards: gold number, and the line starts with a verb</li><li>End card: white, the tagline “Host like an entrepreneur.” and “by CoHostPro”</li><li>Captions: Public Sans 700, white on Host Green at 88% opacity, burned in, phrase by phrase, one gold word per caption</li><li>No bouncing words, no all caps</li></ul></div>
           <div class="kit-card"><h4>Editorial beats — permanent categories</h4><p>Every piece of content sits in one of four beats. They are the recurring categories across the site, email and social, so a reader can follow the topic they care about and the archive stays findable.</p><ul><li><strong>Revenue</strong> — pricing, occupancy, ranking economics and the money math per listing</li><li><strong>Operations</strong> — turnover, messaging systems, calendars and the weekly rhythm</li><li><strong>Guest experience</strong> — photos, listing copy, check-in and reviews</li><li><strong>Growth</strong> — direct bookings, repeat guests, new platforms and adding doors</li></ul><p style="margin-top:8px">Tag every play, article and post with its beat. A week that is all one beat is a planning miss.</p></div>
           <div class="kit-card"><h4>Video formats</h4><p><strong>The Weekly Play</strong> is the flagship. Three supporting formats run alongside it, each with a fixed job and length:</p><ul><li><strong>The Host Take</strong> — 30 to 60 seconds. One opinion or correction, straight to camera or voiceover, tied to the week's play</li><li><strong>By the Numbers</strong> — 30 to 60 seconds. One real number, shown with its source and date range, and what a host should do about it</li><li><strong>Field Notes</strong> — 45 to 90 seconds. A real operator moment: what happened, what changed, what it cost or earned. Permission first, real numbers only</li></ul><p style="margin-top:8px">Supporting formats never carry their own calls to action. Every format ends at the same two doors: the free Launch Checklist, then CoHost Pro Solo once it ships.</p></div>
         </div>
@@ -1138,7 +1140,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
         </div>
         <div class="kit-card" style="margin-top:16px"><h4>Setup checklist — public layer</h4><ul>
           <li>☐ Name: Hostrepreneur</li>
-          <li>☐ Tagline: Run like a Hostrepreneur.</li>
+          <li>☐ Tagline: Host like an entrepreneur.</li>
           <li>☐ About page written in the brand voice: a host who has done it, talking to another host</li>
           <li>☐ Producer credit on the about page: by CoHostPro</li>
           <li>☐ Sections: Weekly Play · Playbooks · Field Notes · Community</li>
@@ -1200,7 +1202,7 @@ table.dash th{background:var(--tile);font-size:.85rem;font-weight:700}
   // Checklist download helper
   var checklistText=[
     'HOSTREPRENEUR LAUNCH CHECKLIST',
-    'Hostrepreneur - Run like a Hostrepreneur. Produced by CoHostPro',
+    'Hostrepreneur - Host like an entrepreneur. Produced by CoHostPro',
     '',
     'LISTING',
     '- Title names place, best feature and who it sleeps',
